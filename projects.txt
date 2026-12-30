@@ -1,6 +1,5 @@
-Project name one | Python, SQL
-- Replace with what you built
-- Replace with the result
-
-Project name two | AWS, PySpark
-- Replace with what you built
+AI Data Quality Monitoring Agent | n8n, JavaScript, PostgreSQL, Groq LLM, Docker
+• Built an AI-powered workflow to automate data quality monitoring using REST API integration and n8n.
+• Implemented JavaScript-based validation to identify missing fields, invalid values, and duplicate records.
+• Integrated an LLM to generate data quality analysis and actionable insights from validation results.
+• Integrated PostgreSQL for storing monitoring results and conditional email alerts for quality issues.
